@@ -1,8 +1,8 @@
 class Codetypera2a < Formula
   desc "A2A hub, dispatcher and launcher for opencode v2 agents"
   homepage "https://github.com/CarGDev/codetyper.a2a"
-  url "https://github.com/CarGDev/codetyper.a2a/archive/refs/tags/v4.0.1.tar.gz"
-  sha256 "3f5141c5695ee24255a1ff43d365e0aa971ac39f7209de7d92c3abacb1136bf4"
+  url "https://github.com/CarGDev/codetyper.a2a/archive/refs/tags/v4.0.2.tar.gz"
+  sha256 "2dc3b3130febdb783e088acd337a43bac37f4482302516f076966f03d86e53a7"
   license "MIT"
   head "https://github.com/CarGDev/codetyper.a2a.git", branch: "master"
 
